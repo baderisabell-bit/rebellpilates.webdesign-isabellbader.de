@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Classical private Pilates in Baierbrunn, near Pullach and Grünwald. Two private sessions for the price of one.">
+  <title>Rebell Pilates | Classical Pilates, one to one</title>
+  <style>
+
+/* ROBOTO */
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/roboto-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/roboto-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/roboto-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* LORA */
+
+@font-face {
+  font-family: 'Lora';
+  src: url('fonts/lora-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('fonts/lora-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('fonts/lora-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+:root {
+  --red: #d92b1d;
+  --ink: #202124;
+  --muted: #6f7072;
+  --soft: #f5f4f1;
+  --line: #e5e5e5;
+  --content: 1120px;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-header {
+  height: 76px; padding: 0 max(6vw, 24px);
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid #eee;
+}
+.wordmark {
+  display: inline-block; padding: 7px 13px;
+  border: 1.5px solid var(--red); color: var(--ink);
+  text-decoration: none; letter-spacing: .16em;
+  font-size: 12px; font-weight: 800;
+}
+.phone { text-decoration: none; font-size: 13px; font-weight: 600; }
+.section-wrap { width: min(var(--content), 88%); margin: 0 auto; }
+.hero {
+  min-height: 480px; display: grid; grid-template-columns: .95fr 1.05fr;
+  gap: 7%; align-items: center; padding-top: 68px; padding-bottom: 76px;
+}
+.rating { margin: 0 0 18px; font-size: 12px; color: var(--muted); }
+h1, h2, p { margin-top: 0; }
+h1 { max-width: 520px; margin-bottom: 14px; font-size: clamp(36px, 4vw, 54px); line-height: 1.06; letter-spacing: -.045em; font-weight: 800; }
+.lead { margin-bottom: 18px; font-size: 16px; }
+.price-row { display: flex; align-items: baseline; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.price-row strong { font-size: 30px; line-height: 1.2; }
+.price-row del { color: #858585; font-size: 14px; }
+.price-row span { color: var(--muted); font-size: 12px; }
+.offer-copy { max-width: 430px; margin: 8px 0 20px; font-size: 14px; }
+.button {
+  display: inline-flex; justify-content: center; align-items: center;
+  min-height: 48px; padding: 0 25px; border: 0;
+  background: var(--red); color: #fff; text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;
+}
+.button:hover { background: #b92117; transform: translateY(-1px); }
+.fine-print { margin: 12px 0 0; color: var(--muted); font-size: 11px; }
+.image-frame { overflow: hidden; background: #e9e7e2; }
+.hero-image { height: 330px; }
+.apparatus-section, .teacher-section { background: var(--soft); }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; align-items: center; padding-top: 70px; padding-bottom: 70px; }
+.apparatus-image { height: 300px; }
+.eyebrow { margin-bottom: 8px; color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+h2 { margin-bottom: 15px; font-size: clamp(25px, 2.5vw, 34px); line-height: 1.15; letter-spacing: -.035em; }
+.section-copy p:last-child { margin-bottom: 0; font-size: 14px; }
+.benefits { display: grid; grid-template-columns: .7fr 1.3fr; gap: 7%; padding-top: 68px; padding-bottom: 68px; }
+.benefits h2 { font-size: 30px; }
+.benefit-list p { margin: 0; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.benefit-list strong { font-weight: 800; }
+.teacher-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; padding-top: 68px; padding-bottom: 68px; }
+.teacher-heading { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+.teacher-photo { width: 84px; height: 84px; object-fit: cover; }
+.teacher-heading .eyebrow { margin-bottom: 2px; }
+.teacher-heading h2 { margin: 0; font-size: 25px; }
+.teacher-copy > p { font-size: 13px; }
+blockquote { margin: 22px 0 0; padding-left: 16px; border-left: 2px solid var(--red); font-size: 13px; }
+blockquote p { margin-bottom: 4px; }
+blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
+.faq h2 { margin-bottom: 18px; }
+.faq details { border-top: 1px solid var(--line); }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { position: relative; padding: 14px 28px 14px 0; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 3px; top: 10px; font-size: 20px; font-weight: 400; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 25px 15px 0; color: #555; font-size: 13px; }
+.booking-band { background: #202124; color: #fff; }
+.booking-inner { display: flex; justify-content: space-between; align-items: center; gap: 40px; padding-top: 42px; padding-bottom: 42px; }
+.booking-inner h2 { margin-bottom: 7px; font-size: 27px; }
+.booking-inner p { max-width: 740px; margin: 0; color: #d1d1d1; font-size: 11px; }
+.booking-inner .button { flex: 0 0 auto; min-width: 190px; }
+.button-light { background: var(--red); }
+.site-footer { min-height: 72px; width: min(var(--content), 88%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--muted); font-size: 11px; }
+.site-footer nav { display: flex; gap: 20px; }
+.site-footer a, .site-footer button { color: inherit; font: inherit; }
+.site-footer button { padding: 0; border: 0; background: none; text-decoration: underline; cursor: pointer; }
+.mobile-sticky-cta { display: none; }
+
+@media (max-width: 760px) {
+  .site-header { height: 64px; padding: 0 6%; }
+  .phone { font-size: 12px; }
+  .section-wrap { width: 88%; }
+  .hero { display: flex; flex-direction: column; align-items: stretch; gap: 28px; padding-top: 38px; padding-bottom: 48px; }
+  h1 { max-width: 600px; font-size: clamp(36px, 10vw, 48px); }
+  .hero-image { height: 260px; order: -1; }
+  .hero-copy { display: contents; }
+  .rating { order: 0; margin-bottom: -18px; }
+  h1 { order: 1; }
+  .lead { order: 2; }
+  .price-row { order: 3; }
+  .offer-copy { order: 4; }
+  .hero-copy .button { order: 5; align-self: flex-start; }
+  .fine-print { order: 6; }
+  .split, .benefits, .teacher-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 46px; padding-bottom: 46px; }
+  .apparatus-image { height: 245px; }
+  .benefits h2 { margin-bottom: -10px; }
+  .teacher-grid { gap: 38px; }
+  .booking-inner { display: block; padding-top: 34px; padding-bottom: 34px; }
+  .booking-inner .button { margin-top: 22px; width: 100%; }
+  .site-footer { align-items: flex-start; flex-direction: column; padding-top: 20px; padding-bottom: 82px; gap: 10px; }
+  .site-footer nav { flex-wrap: wrap; gap: 14px; }
+  .mobile-sticky-cta {
+    position: fixed; z-index: 10; left: 12px; right: 12px; bottom: 12px;
+    display: flex; justify-content: center; align-items: center; min-height: 50px;
+    background: var(--red); color: #fff; text-decoration: none; font-size: 14px; font-weight: 800;
+    box-shadow: 0 5px 22px rgba(0,0,0,.18);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Rebell Pilates home">REBELL PILATES</a>
+    <a class="phone" href="tel:+491748238738" aria-label="Call Rebell Pilates">☎ <span>0174 8238738</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="rating">★ 5.0 on Google · Baierbrunn</p>
+        <h1>Two private Pilates sessions for the price of one</h1>
+        <p class="lead">Classical Pilates, one to one, near Pullach and Grünwald.</p>
+        <div class="price-row">
+          <strong>€120</strong><del>€240</del><span>2 × 50 min · VAT incl.</span>
+        </div>
+        <p class="offer-copy">Book your first private session for €120 and enjoy your second session on us within the same week.</p>
+        <a class="button" href="#booking">Book your first session</a>
+        <p class="fine-print">Free cancellation up to 12 hours before.</p>
+      </div>
+      <div class="hero-image image-frame">
+        <img src="images/pilatesbaierbrunn.jpeg" alt="Private classical Pilates session on the Reformer">
+      </div>
+    </section>
+
+    <section class="apparatus-section">
+      <div class="section-wrap split">
+        <div class="image-frame apparatus-image">
+          <img src="images/pull-up.jpg" alt="Classical Pilates apparatus in the studio">
+        </div>
+        <div class="section-copy">
+          <p class="eyebrow">Looking for Reformer Pilates?</p>
+          <h2>The Reformer, and the rest of the method.</h2>
+          <p>During your private session at our Baierbrunn studio, you use the complete original apparatus: Reformer, Wunda Chair, Cadillac, Arm Chair and barrels. Rebell Pilates is a fully equipped classical Pilates studio close to Pullach, Grünwald, Solln and Harlaching where you can experience the complete Pilates system.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits section-wrap">
+      <h2>Why Private Pilates?</h2>
+      <div class="benefit-list">
+        <p><strong>Full attention.</strong> No group pace, no music, no other lesson in the room.</p>
+        <p><strong>Your goals.</strong> Less back stiffness, easier movement or better athletic performance.</p>
+        <p><strong>Your schedule.</strong> No timetable. Mornings, evenings or weekends.</p>
+        <p><strong>Commitment.</strong> A fixed appointment keeps you going, week after week.</p>
+        <p><strong>Discretion.</strong> A quiet private studio with shower and parking.</p>
+      </div>
+    </section>
+
+    <section class="teacher-section">
+      <div class="section-wrap teacher-grid">
+        <div class="teacher-copy">
+          <div class="teacher-heading">
+            <img class="teacher-photo" src="images/b&w.jpg" alt="Alice R. Talkington">
+            <div><p class="eyebrow">Your teacher</p><h2>Alice R. Talkington</h2></div>
+          </div>
+          <p>Alice is a former dancer who trained in the classical method at Romana's Pilates and with first-generation teachers including Jay Grimes and Edwina Fontaine, students of Joseph and Clara Pilates. She has taught in London, Geneva, Vienna, Munich, France, Hong Kong and the US, and in 2015 organised Germany's first Contrology congress.</p>
+          <p>Contrology is the name Joseph Pilates gave his original method. Alice teaches it as he did in his New York studio: precise and systematic, on apparatus built to his original patents. Sessions in English or German.</p>
+          <blockquote>
+            <p>[One client review, with written permission. No healing claims.]</p>
+            <cite>[First name, town]</cite>
+          </blockquote>
+        </div>
+
+        <div class="faq">
+          <h2>Questions</h2>
+          <details>
+            <summary>Is this a Reformer class?</summary>
+            <p>No. Every session is private and uses the Reformer and the other original apparatus.</p>
+          </details>
+          <details>
+            <summary>I've never done Pilates.</summary>
+            <p>No problem. Every session starts at your level.</p>
+          </details>
+          <details>
+            <summary>I have back problems.</summary>
+            <p>Check with your doctor first and tell Alice when you book. Pilates doesn't replace medical treatment.</p>
+          </details>
+          <details>
+            <summary>My schedule changes every week.</summary>
+            <p>No timetable. Book each session when it suits you, 6am to 8pm, weekends included.</p>
+          </details>
+          <details>
+            <summary>Can I cancel?</summary>
+            <p>Free of charge up to 12 hours before.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-band" id="booking">
+      <div class="section-wrap booking-inner">
+        <div>
+          <h2>Two private sessions for the price of one</h2>
+          <p>Am Georgenstein 14, 82065 Baierbrunn · S7 Buchenhain · For Baierbrunn, Pullach, Grünwald, Icking, Straßlach, Ebenhausen, Schäftlarn, Solln and Harlaching.</p>
+        </div>
+        <!-- Replace # with your booking URL -->
+        <a class="button button-light" href="mailto:hello@rebellpilates.com?subject=Private%20Pilates%20booking">Book your first session</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Rebell Pilates · Baierbrunn</span>
+    <nav aria-label="Legal links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Privacy policy</a>
+      <button type="button" id="cookie-settings">Cookie settings</button>
+    </nav>
+  </footer>
+
+  <a class="mobile-sticky-cta" href="#booking">Book – 2nd session free</a>
+  <script>
+// Small enhancement: keep the FAQ native and accessible.
+// Replace the cookie-settings placeholder with your consent-management tool.
+document.getElementById("cookie-settings")?.addEventListener("click", () => {
+  alert("Connect your cookie consent tool here to manage cookie settings.");
+});
+
+  </script>
+</body>
+</html>

@@ -744,8 +744,9 @@ document.addEventListener("DOMContentLoaded", function () {
                 });
 
                 if (response.ok) {
-                    showFormMessage(form, t.success, "success");
                     form.reset();
+                    window.location.href = "danke.html";
+                }
                 } else {
                     const data = await response.json();
                     let errorMsg = t.errorGeneric;

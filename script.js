@@ -746,7 +746,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (response.ok) {
                     form.reset();
                     window.location.href = "danke.html";
-                }
+                
                 } else {
                     const data = await response.json();
                     let errorMsg = t.errorGeneric;

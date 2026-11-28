@@ -138,16 +138,27 @@ const translations = {
     datenschutz_kontaktformular_google_maps: "5. Google Maps",
     datenschutz_kontaktformular_google_maps_text: "Auf unserer Website verwenden wir Google Maps, um Ihnen unseren Standort und die Anfahrt zu unserem Studio anzuzeigen.",
     datenschutz_kontaktformular_google_maps_text2: "Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.",
-    datenschutz_kontaktformular_google_maps_text3: "Beim Aufruf der Karte wird eine Verbindung zu Google hergestellt.",
-    datenschutz_kontaktformular_google_maps_text4: "Dabei können insbesondere Ihre IP-Adresse und weitere technische Daten an Google übermittelt werden. Dabei kann es auch zu einer Übermittlung personenbezogener Daten in Länder außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums, insbesondere in die USA, kommen.",
-    datenschutz_kontaktformular_google_maps_text5: "<strong>Rechtsgrundlage:</strong> Die rechtliche Grundlage für die Einbindung und die damit verbundene Datenübermittlung sollte geprüft und an die konkrete Nutzung angepasst werden.",
-    datenschutz_kontaktformular_google_maps_text6: "Weitere Informationen zum Datenschutz bei Google finden Sie unter: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">https://policies.google.com/privacy</a>",
+    datenschutz_kontaktformular_google_maps_text3: "Die Karte wird erst geladen, nachdem Sie hierzu über unser Einwilligungsbanner bzw. die Zwei-Klick-Lösung Ihre Einwilligung erteilt haben. Beim Aufruf der Karte wird eine Verbindung zu Servern von Google hergestellt. Dabei können insbesondere Ihre IP-Adresse, Standortdaten (sofern Sie diese freigeben) und weitere technische Daten an Google übermittelt sowie Cookies bzw. ähnliche Speichertechnologien eingesetzt werden. Dabei kann es auch zu einer Übermittlung personenbezogener Daten in Länder außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums, insbesondere an die Google LLC in den USA, kommen. Für Datenübermittlungen in die USA stützt sich Google auf das EU-US Data Privacy Framework sowie auf Standardvertragsklauseln der Europäischen Kommission.",
+    datenschutz_kontaktformular_google_maps_text4: "Rechtsgrundlage: Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO sowie § 25 Abs. 1 TDDDG. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft über die Cookie-Einstellungen auf unserer Website widerrufen.",
+    datenschutz_kontaktformular_google_maps_text5: 'Weitere Informationen zum Datenschutz bei Google finden Sie unter: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',
     datenschutz_kontaktformular_youtube: "6. YouTube",
     datenschutz_kontaktformular_youtube_text: "Auf unserer Website werden Videos der Plattform YouTube eingebunden. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.",
-    datenschutz_kontaktformular_youtube_text2: "Beim Aufruf des Videos wird eine Verbindung zu YouTube hergestellt.",
-    datenschutz_kontaktformular_youtube_text3: "Dabei können insbesondere Ihre IP-Adresse und weitere technische Daten an Google übermittelt werden. Dabei kann es auch zu einer Übermittlung personenbezogener Daten in Länder außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums, insbesondere in die USA, kommen.",
-    datenschutz_kontaktformular_youtube_text4: "Rechtsgrundlage: Die rechtliche Grundlage für die Einbindung und die damit verbundene Datenübermittlung sollte geprüft und an die konkrete Nutzung angepasst werden.",
-    datenschutz_kontaktformular_youtube_text5: "Weitere Informationen zum Datenschutz bei Google finden Sie unter: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">https://policies.google.com/privacy</a>",
+    datenschutz_kontaktformular_youtube_text2: "Die Videos werden erst geladen, nachdem Sie hierzu über unser Einwilligungsbanner bzw. die Zwei-Klick-Lösung Ihre Einwilligung erteilt haben. Beim Laden und Abspielen eines Videos wird eine Verbindung zu Servern von YouTube bzw. Google hergestellt. Dabei können insbesondere Ihre IP-Adresse, Informationen zum aufgerufenen Video und weitere technische Daten übermittelt sowie Cookies bzw. ähnliche Speichertechnologien (z. B. zur Wiedergabe und Nutzungsanalyse) eingesetzt werden. Dabei kann es auch zu einer Übermittlung personenbezogener Daten in Länder außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums, insbesondere an die Google LLC in den USA, kommen. Für Datenübermittlungen in die USA stützt sich Google auf das EU-US Data Privacy Framework sowie auf Standardvertragsklauseln der Europäischen Kommission.",
+    datenschutz_kontaktformular_youtube_text3: "Rechtsgrundlage: Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO sowie § 25 Abs. 1 TDDDG. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft über die Cookie-Einstellungen auf unserer Website widerrufen.",
+    datenschutz_kontaktformular_youtube_text4: 'Weitere Informationen zu YouTube und dem Datenschutz finden Sie unter: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',
+    datenschutz_cookes_title: "7. Cookies, Einwilligungsmanagement und Webanalyse",
+    datenschutz_cookes_text1: "Cookie-Einstellungen und CookieHub",
+    datenschutz_cookes_text2: "Unsere Website verwendet Cookies und ähnliche Technologien. Cookies sind kleine Textdateien, die von Ihrem Browser auf Ihrem Endgerät gespeichert werden. Einige Cookies sind technisch erforderlich, damit unsere Website sicher und korrekt funktioniert (z. B. das Cookie „cookiehub“ zur Speicherung Ihrer Einwilligungseinstellungen mit einer Speicherdauer von bis zu 365 Tagen).",
+    datenschutz_cookes_text3: "Für die Verwaltung Ihrer Einwilligungen setzen wir den Dienst CookieHub ein (Anbieter: CookieHub ehf., Garðastræti 2, 101 Reykjavík, Island). Über das Einwilligungsbanner sowie über den Link bzw. Button zu den Cookie-Einstellungen können Sie Ihre Auswahl jederzeit einsehen, ändern oder mit Wirkung für die Zukunft widerrufen. Ohne ausdrückliche Einwilligung werden nicht erforderliche Cookies nicht gesetzt (Google Consent Mode v2).",
+    datenschutz_cookes_text4: "Rechtsgrundlage: Soweit Cookies technisch zwingend erforderlich sind, erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO bzw. § 25 Abs. 2 Nr. 2 TDDDG. Für Statistik- und sonstige einwilligungspflichtige Cookies ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO sowie § 25 Abs. 1 TDDDG die Rechtsgrundlage.",
+    datenschutz_cookes_text5: "Google Tag Manager",
+    datenschutz_cookes_text6: "Wir nutzen den Google Tag Manager (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Der Google Tag Manager selbst legt in der Regel keine eigenen Nutzerprofile an und speichert keine dauerhaften Tracking-Cookies, sondern dient dazu, Tags und Skripte (wie Google Analytics) gesteuert und im Einklang mit Ihrem Einwilligungsstatus auszulösen.",
+    datenschutz_cookes_text7: "Google Analytics 4",
+    datenschutz_cookes_text8: "Sofern Sie eingewilligt haben, verwenden wir Google Analytics 4 (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland), um Zugriffe und Nutzerinteraktionen auf unserer Website auszuwerten. Dabei werden unter anderem die Cookies „_ga“ sowie „_ga_*“ (Speicherdauer in der Regel bis zu 400 Tage) gesetzt und pseudonymisierte Nutzungsdaten verarbeitet.",
+    datenschutz_cookes_text9: "Im Rahmen der Nutzung von Google Analytics kann es auch zu einer Übermittlung von Daten an Server der Google LLC in den USA kommen. Für internationale Datenübermittlungen werden nach Angaben von Google geeignete Garantien wie das EU-US Data Privacy Framework bzw. Standardvertragsklauseln eingesetzt.",
+    datenschutz_cookes_text10: "Google Fonts",
+    datenschutz_cookes_text11: "Zur einheitlichen Darstellung von Schriftarten können Google Fonts (Anbieter: Google Ireland Limited) eingesetzt werden. Beim Laden von Schriftarten können technische Verbindungsdaten (wie IP-Adresse und Browserinformationen) an Server von Google übermittelt werden.",
+    datenschutz_cookes_text12: 'Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer einheitlichen Darstellung). Weitere Informationen zum Datenschutz bei Google finden Sie unter: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',
     datenschutz_kontaktformular_rechte: "8. Ihre Rechte",
     datenschutz_kontaktformular_rechte_text: "Sie haben im Rahmen der gesetzlichen Bestimmungen das Recht auf Auskunft über Ihre bei uns gespeicherten personenbezogenen Daten sowie auf Berichtigung, Löschung und Einschränkung der Verarbeitung.",
     datenschutz_kontaktformular_rechte_text2: "Darüber hinaus haben Sie, soweit die gesetzlichen Voraussetzungen vorliegen, das Recht auf Datenübertragbarkeit und das Recht, der Verarbeitung Ihrer personenbezogenen Daten zu widersprechen.",
@@ -160,7 +171,7 @@ const translations = {
     datenschutz_kontaktformular_widerspruch_text2: "Die Betreiberin der Website behält sich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails, vor.",
     datenschutz_kontaktformular_aktualitaet: "10. Aktualität dieser Datenschutzerklärung",
     datenschutz_kontaktformular_aktualitaet_text: "Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn dies aufgrund rechtlicher oder technischer Änderungen erforderlich wird. Es gilt jeweils die zum Zeitpunkt des Besuchs dieser Website aktuelle Fassung.",
-    datenschutz_kontaktformular_aktualitaet_stand: "Stand: 24.09.2026",
+    datenschutz_kontaktformular_aktualitaet_stand: "Stand: 28.11.2026",
     thank_you_message: "Vielen Dank für deine Nachricht!",
     thank_you_submessage: "Wir haben deine Anfrage erhalten und melden uns in der Regel innerhalb von 24 Stunden (werktags) bei dir.",
     thank_you_text: "In der Zwischenzeit kannst du hier weiterschauen:",
@@ -304,17 +315,27 @@ const translations = {
     datenschutz_kontaktformular_google_maps: "5. Google Maps",
     datenschutz_kontaktformular_google_maps_text: "We use Google Maps on our website to show you our location and directions to our studio.",
     datenschutz_kontaktformular_google_maps_text2: "The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland.",
-    datenschutz_kontaktformular_google_maps_text3: "When the map is accessed, a connection to Google is established.",
-    datenschutz_kontaktformular_google_maps_text4: "In particular, your IP address and other technical data may be transmitted to Google. Personal data may also be transferred to countries outside the European Union or the European Economic Area, particularly the United States.",
-    datenschutz_kontaktformular_google_maps_text5: "<strong>Legal basis:</strong> The legal basis for the integration and the associated data transfer should be reviewed and adapted to the specific implementation.",
-    datenschutz_kontaktformular_google_maps_text6: "For more information about data protection at Google, please visit: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">https://policies.google.com/privacy</a>",
+    datenschutz_kontaktformular_google_maps_text3: "The map is only loaded after you have given your consent via our consent banner or two-click solution. When the map is accessed, a connection is established to Google servers. In particular, your IP address, location data (if you enable it), and other technical data may be transmitted to Google, and cookies or similar storage technologies may be used. Personal data may also be transferred to countries outside the European Union or the European Economic Area, in particular to Google LLC in the USA. For data transfers to the USA, Google relies on the EU-US Data Privacy Framework as well as Standard Contractual Clauses of the European Commission.",
+    datenschutz_kontaktformular_google_maps_text4: "Legal basis: Your consent pursuant to Art. 6 (1) (a) GDPR and Section 25 (1) TDDDG. You can withdraw your consent at any time with effect for the future via the cookie settings on our website.",
+    datenschutz_kontaktformular_google_maps_text5: 'Further information on data protection at Google can be found at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',
     datenschutz_kontaktformular_youtube: "6. YouTube",
     datenschutz_kontaktformular_youtube_text: "Videos from the YouTube platform are embedded on our website. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland.",
-    datenschutz_kontaktformular_youtube_text2: "When the video is accessed, a connection to YouTube is established.",
-    datenschutz_kontaktformular_youtube_text3: "In particular, your IP address and other technical data may be transmitted to Google. Personal data may also be transferred to countries outside the European Union or the European Economic Area, particularly the United States.",
-    datenschutz_kontaktformular_youtube_text4: "Legal basis: The legal basis for the integration and the associated data transfer should be reviewed and adapted to the specific implementation.",
-    datenschutz_kontaktformular_youtube_text5: "For more information about data protection at Google, please visit: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">https://policies.google.com/privacy</a>",
-    datenschutz_kontaktformular_rechte: "8. Your Rights",
+    datenschutz_kontaktformular_youtube_text2: "The videos are only loaded after you have given your consent via our consent banner or two-click solution. When loading and playing a video, a connection is established to YouTube or Google servers. In particular, your IP address, information about the video accessed, and other technical data may be transmitted, and cookies or similar storage technologies (e.g., for playback and usage analysis) may be used. Personal data may also be transferred to countries outside the European Union or the European Economic Area, in particular to Google LLC in the USA. For data transfers to the USA, Google relies on the EU-US Data Privacy Framework as well as Standard Contractual Clauses of the European Commission.",
+    datenschutz_kontaktformular_youtube_text3: "Legal basis: Your consent pursuant to Art. 6 (1) (a) GDPR and Section 25 (1) TDDDG. You can withdraw your consent at any time with effect for the future via the cookie settings on our website.",
+    datenschutz_kontaktformular_youtube_text4: 'Further information on YouTube and data protection can be found at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',
+    datenschutz_cookes_title: "7. Cookies, Consent Management, and Web Analytics",
+    datenschutz_cookes_text1: "Cookie Settings and CookieHub",
+    datenschutz_cookes_text2: "Our website uses cookies and similar technologies. Cookies are small text files stored on your device by your browser. Some cookies are technically necessary for our website to function securely and properly (e.g., the cookie “cookiehub” to store your consent preferences for up to 365 days).",
+    datenschutz_cookes_text3: "To manage your consents, we use the CookieHub service (provider: CookieHub ehf., Garðastræti 2, 101 Reykjavík, Iceland). You can view, change, or withdraw your selection at any time with effect for the future via the consent banner as well as via the cookie settings link or button. Without your explicit consent, non-essential cookies are not set (Google Consent Mode v2).",
+    datenschutz_cookes_text4: "Legal basis: Insofar as cookies are technically strictly necessary, processing is based on Art. 6 (1) (f) GDPR and Section 25 (2) No. 2 TDDDG. For analytics and other cookies requiring consent, your consent pursuant to Art. 6 (1) (a) GDPR and Section 25 (1) TDDDG serves as the legal basis.",
+    datenschutz_cookes_text5: "Google Tag Manager",
+    datenschutz_cookes_text6: "We use Google Tag Manager (provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). Google Tag Manager itself generally does not create user profiles or store persistent tracking cookies, but is used to deploy tags and scripts (such as Google Analytics) in a controlled manner in accordance with your consent status.",
+    datenschutz_cookes_text7: "Google Analytics 4",
+    datenschutz_cookes_text8: "Provided you have given your consent, we use Google Analytics 4 (provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) to evaluate website visits and user interactions. Among other things, the cookies “_ga” and “_ga_*” (typically stored for up to 400 days) are set and pseudonymized usage data is processed.",
+    datenschutz_cookes_text9: "When using Google Analytics, data may also be transmitted to servers of Google LLC in the USA. According to Google, appropriate safeguards such as the EU-US Data Privacy Framework or Standard Contractual Clauses are used for international data transfers.",
+    datenschutz_cookes_text10: "Google Fonts",
+    datenschutz_cookes_text11: "Google Fonts (provider: Google Ireland Limited) may be used for the uniform display of fonts. When fonts are loaded, technical connection data (such as IP address and browser information) may be transmitted to Google servers.",
+    datenschutz_cookes_text12: 'Legal basis: Art. 6 (1) (a) GDPR (consent) or Art. 6 (1) (f) GDPR (legitimate interest in a uniform presentation). Further information on data protection at Google can be found at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>',    datenschutz_kontaktformular_rechte: "8. Your Rights",
     datenschutz_kontaktformular_rechte_text: "Within the scope of the applicable legal provisions, you have the right to obtain information about the personal data we store about you, as well as the right to rectification, erasure, and restriction of processing.",
     datenschutz_kontaktformular_rechte_text2: "Furthermore, where the legal requirements are met, you have the right to data portability and the right to object to the processing of your personal data.",
     datenschutz_kontaktformular_rechte_text3: "Where processing is based on your consent, you may withdraw your consent at any time with effect for the future. The lawfulness of processing carried out before the withdrawal remains unaffected.",
@@ -326,7 +347,7 @@ const translations = {
     datenschutz_kontaktformular_widerspruch_text2: "The website operator reserves the right to take legal action in the event of unsolicited advertising, such as spam emails.",
     datenschutz_kontaktformular_aktualitaet: "10. Updates to this Privacy Policy",
     datenschutz_kontaktformular_aktualitaet_text: "We reserve the right to amend this Privacy Policy if this becomes necessary due to legal or technical changes. The version applicable at the time of your visit to the website shall apply.",
-    datenschutz_kontaktformular_aktualitaet_stand: "Last updated: 24 September 2026",
+    datenschutz_kontaktformular_aktualitaet_stand: "Last updated: 28 November 2026",
     thank_you_message: "Thank you for your message!",
     thank_you_submessage: "We have received your request and will get back to you within 24 hours (weekdays).",
     thank_you_text: "In the meantime, you can check out our offerings:",
@@ -681,7 +702,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /*Kontaktformular*/
 document.addEventListener("DOMContentLoaded", function () {
-    const contactForm = document.querySelector(".contact-form");
+    const contactForm = document.querySelector(".contact-form:not([data-native-submit])");
 
     if (contactForm) {
         contactForm.addEventListener("submit", async function (e) {
@@ -746,7 +767,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (response.ok) {
                     form.reset();
                     window.location.href = "danke.html";
-                
                 } else {
                     const data = await response.json();
                     let errorMsg = t.errorGeneric;

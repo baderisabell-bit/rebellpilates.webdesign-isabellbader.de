@@ -139,7 +139,12 @@ const translations = {
     datenschutz_kontaktformular_widerspruch_text2: "Die Betreiberin der Website behält sich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails, vor.",
     datenschutz_kontaktformular_aktualitaet: "10. Aktualität dieser Datenschutzerklärung",
     datenschutz_kontaktformular_aktualitaet_text: "Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn dies aufgrund rechtlicher oder technischer Änderungen erforderlich wird. Es gilt jeweils die zum Zeitpunkt des Besuchs dieser Website aktuelle Fassung.",
-    datenschutz_kontaktformular_aktualitaet_stand: "Stand: 24.09.2026" 
+    datenschutz_kontaktformular_aktualitaet_stand: "Stand: 24.09.2026",
+    thank_you_message: "Vielen Dank für deine Nachricht!",
+    thank_you_submessage: "Wir haben deine Anfrage erhalten und melden uns in der Regel innerhalb von 24 Stunden (werktags) bei dir.",
+    thank_you_text: "In der Zwischenzeit kannst du hier weiterschauen:",
+    thank_you_link_1: "Zur Startseite",
+    thank_you_link_2: "Leistungen",
 },
     en: {
     hero_description: 'Personalized one-on-one training for lasting strength, flexibility, and physical balance.',
@@ -282,7 +287,12 @@ const translations = {
     datenschutz_kontaktformular_widerspruch_text2: "The website operator reserves the right to take legal action in the event of unsolicited advertising, such as spam emails.",
     datenschutz_kontaktformular_aktualitaet: "10. Updates to this Privacy Policy",
     datenschutz_kontaktformular_aktualitaet_text: "We reserve the right to amend this Privacy Policy if this becomes necessary due to legal or technical changes. The version applicable at the time of your visit to the website shall apply.",
-    datenschutz_kontaktformular_aktualitaet_stand: "Last updated: 24 September 2026"
+    datenschutz_kontaktformular_aktualitaet_stand: "Last updated: 24 September 2026",
+    thank_you_message: "Thank you for your message!",
+    thank_you_submessage: "We have received your request and will get back to you within 24 hours (weekdays).",
+    thank_you_text: "In the meantime, you can check out our offerings:",
+    thank_you_link_1: "Home",
+    thank_you_link_2: "Services",
     }   
 };
 

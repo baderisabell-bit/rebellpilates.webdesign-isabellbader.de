@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FG5BPDL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Classical private Pilates in Baierbrunn, near Pullach and Grünwald. Two private sessions for the price of one.">
@@ -91,6 +99,10 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   text-decoration: none; letter-spacing: .16em;
   font-size: 12px; font-weight: 800;
 }
+.wordmark:hover {
+  background: var(--red);
+  color: #fff;
+}
 .phone { text-decoration: none; font-size: 13px; font-weight: 600; }
 .section-wrap { width: min(var(--content), 88%); margin: 0 auto; }
 .hero {
@@ -149,11 +161,26 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
 .booking-inner p { max-width: 740px; margin: 0; color: #d1d1d1; font-size: 11px; }
 .booking-inner .button { flex: 0 0 auto; min-width: 190px; }
 .button-light { background: var(--red); }
-.site-footer { min-height: 72px; width: min(var(--content), 88%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--muted); font-size: 11px; }
+.site-footer { min-height: 72px; width: min(var(--content), 88%); margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 11px; }
 .site-footer nav { display: flex; gap: 20px; }
 .site-footer a, .site-footer button { color: inherit; font: inherit; }
 .site-footer button { padding: 0; border: 0; background: none; text-decoration: underline; cursor: pointer; }
-.mobile-sticky-cta { display: none; }
+.mobile-sticky-cta {
+    display: none;}
+.desktop-cta {display: inline-flex; justify-content: center; align-items: center;
+  min-height: 48px; padding: 0 25px; border: 0; margin-top: 22px;
+  background: var(--red); color: #fff; text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;
+}
+.mobile-cta {display: none;}
+.desktop-cta2 {display: inline-flex; justify-content: center; align-items: center;
+  min-height: 48px; padding: 0 25px; border: 0;
+  background: var(--red); color: #fff; text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;}
+#footer-button { display: inline-flex; justify-content: center; align-items: center;
+  min-height: 48px; padding: 0 25px; border: 0;
+  color: #b92117; text-decoration: underline; background: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;}
 
 @media (max-width: 760px) {
   .site-header { height: 64px; padding: 0 6%; }
@@ -178,12 +205,22 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
   .booking-inner .button { margin-top: 22px; width: 100%; }
   .site-footer { align-items: flex-start; flex-direction: column; padding-top: 20px; padding-bottom: 82px; gap: 10px; }
   .site-footer nav { flex-wrap: wrap; gap: 14px; }
-  .mobile-sticky-cta {
-    position: fixed; z-index: 10; left: 12px; right: 12px; bottom: 12px;
+  .mobile-sticky-cta { position: fixed; z-index: 10; left: 12px; right: 12px; bottom: 12px;
     display: flex; justify-content: center; align-items: center; min-height: 50px;
     background: var(--red); color: #fff; text-decoration: none; font-size: 14px; font-weight: 800;
-    box-shadow: 0 5px 22px rgba(0,0,0,.18);
+    box-shadow: 0 5px 22px rgba(0,0,0,.18);}
+  .desktop-cta { 
+  display: none;
   }
+  .mobile-cta {display: inline-flex; justify-content: center; align-items: center;
+  min-height: 48px; padding: 0 25px; border: 0;
+  background: var(--red); color: #fff; text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;}
+  .desktop-cta2 {display: none;}
+  #footer-button { display: inline-flex; justify-content: left; align-items: left;
+  min-height: 48px; padding: 0 ; border: 0;
+  color: #b92117; text-decoration: underline; background: none;
+  font-size: 13px; font-weight: 700; transition: background .2s ease, transform .2s ease;}
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -194,22 +231,22 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Rebell Pilates home">REBELL PILATES</a>
+    <a class="wordmark" href="index.html" aria-label="Rebell Pilates home">REBELL PILATES</a>
     <a class="phone" href="tel:+491748238738" aria-label="Call Rebell Pilates">☎ <span>0174 8238738</span></a>
   </header>
 
   <main id="top">
     <section class="hero section-wrap">
       <div class="hero-copy">
-        <p class="rating">★ 5.0 on Google · Baierbrunn</p>
-        <h1>Two private Pilates sessions for the price of one</h1>
-        <p class="lead">Classical Pilates, one to one, near Pullach and Grünwald.</p>
+        <p class="rating">★ 5.0 Sterne bei Google · Baierbrunn</p>
+        <h1>2. Probestunde kostenlos</h1>
+        <p class="lead">Originales Pilates als Einzeltraining in Baierbrunn, nahe Pullach und Grünwald.</p>
         <div class="price-row">
-          <strong>€120</strong><del>€240</del><span>2 × 50 min · VAT incl.</span>
+          <strong>€120</strong><del>€240</del><span>2 × 50 min · inkl. MwSt.</span>
         </div>
-        <p class="offer-copy">Book your first private session for €120 and enjoy your second session on us within the same week.</p>
-        <a class="button" href="#booking">Book your first session</a>
-        <p class="fine-print">Free cancellation up to 12 hours before.</p>
+        <p class="offer-copy">Deine Probestunde buchen und die zweite Einzelstunde in derselben Woche schenken wir Dir</p>
+        <a class="button" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Pilates Probestunde buchen</a>
+        <p class="fine-print">Kostenlose Stornierung bis 12 Stunden vorher.</p>
       </div>
       <div class="hero-image image-frame">
         <img src="images/pilatesbaierbrunn.jpeg" alt="Private classical Pilates session on the Reformer">
@@ -222,21 +259,21 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
           <img src="images/pull-up.jpg" alt="Classical Pilates apparatus in the studio">
         </div>
         <div class="section-copy">
-          <p class="eyebrow">Looking for Reformer Pilates?</p>
-          <h2>The Reformer, and the rest of the method.</h2>
-          <p>During your private session at our Baierbrunn studio, you use the complete original apparatus: Reformer, Wunda Chair, Cadillac, Arm Chair and barrels. Rebell Pilates is a fully equipped classical Pilates studio close to Pullach, Grünwald, Solln and Harlaching where you can experience the complete Pilates system.</p>
+          <p class="eyebrow">Suchst du nach Reformer-Pilates?</p>
+          <h2>Der Reformer und der Rest der Methode.</h2>
+          <p>Während deiner privaten Sitzung in unserem Baierbrunn-Studio verwendest du das komplette originale Gerät: Reformer, Wunda Chair, Cadillac, Arm Chair und Barrels. Rebell Pilates ist ein voll ausgestattetes klassisches Pilates-Studio in der Nähe von Pullach, Grünwald, Solln und Harlaching, wo du das komplette Pilates-System erleben kannst.</p>
         </div>
       </div>
     </section>
 
     <section class="benefits section-wrap">
-      <h2>Why Private Pilates?</h2>
+      <h2>Warum Private Pilates?</h2>
       <div class="benefit-list">
-        <p><strong>Full attention.</strong> No group pace, no music, no other lesson in the room.</p>
-        <p><strong>Your goals.</strong> Less back stiffness, easier movement or better athletic performance.</p>
-        <p><strong>Your schedule.</strong> No timetable. Mornings, evenings or weekends.</p>
-        <p><strong>Commitment.</strong> A fixed appointment keeps you going, week after week.</p>
-        <p><strong>Discretion.</strong> A quiet private studio with shower and parking.</p>
+        <p><strong>Volle Aufmerksamkeit.</strong> Kein Gruppen-Tempo, keine Musik, keine andere Unterrichtsstunde im Raum.</p>
+        <p><strong>Deine Ziele.</strong> Weniger Rückensteifheit, leichtere Bewegung oder bessere sportliche Leistung.</p>
+        <p><strong>Dein Zeitplan.</strong> Kein Zeitplan. Morgen, Abend oder am Wochenende.</p>
+        <p><strong>Verpflichtung.</strong> Ein fester Termin hält dich am Laufen, Woche für Woche.</p>
+        <p><strong>Discretion.</strong> Ein ruhiges privates Studio mit Dusche und Parkplatz.</p>
       </div>
     </section>
 
@@ -244,11 +281,11 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
       <div class="section-wrap teacher-grid">
         <div class="teacher-copy">
           <div class="teacher-heading">
-            <img class="teacher-photo" src="images/b&w.jpg" alt="Alice R. Talkington">
-            <div><p class="eyebrow">Your teacher</p><h2>Alice R. Talkington</h2></div>
+            <img class="teacher-photo" src="images/biopic.jpg" alt="Alice R. Talkington">
+            <div><p class="eyebrow">Deine Lehrerin</p><h2>Alice R. Talkington</h2></div>
           </div>
-          <p>Alice is a former dancer who trained in the classical method at Romana's Pilates and with first-generation teachers including Jay Grimes and Edwina Fontaine, students of Joseph and Clara Pilates. She has taught in London, Geneva, Vienna, Munich, France, Hong Kong and the US, and in 2015 organised Germany's first Contrology congress.</p>
-          <p>Contrology is the name Joseph Pilates gave his original method. Alice teaches it as he did in his New York studio: precise and systematic, on apparatus built to his original patents. Sessions in English or German.</p>
+          <p>Alice ist eine ehemalige Tänzerin, die sich im klassischen Methoden bei Romana's Pilates und mit erster Generation von Lehrern wie Jay Grimes und Edwina Fontaine, Schülern von Joseph und Clara Pilates, ausgebildet hat. Sie hat in London, Genf, Wien, München, Frankreich, Hong Kong und den USA unterrichtet und 2015 den ersten Contrology-Kongress in Deutschland organisiert.</p>
+          <p>Contrology ist der Name, den Joseph Pilates seiner ursprünglichen Methode gab. Alice unterrichtet sie so wie sie es in ihrem New Yorker Atelier getan hat: präzise und systematisch, auf Apparaten, die auf seinem ursprünglichen Patent gebaut wurden. Sessions in Englisch oder Deutsch.</p>
           <blockquote>
             <p>[One client review, with written permission. No healing claims.]</p>
             <cite>[First name, town]</cite>
@@ -256,27 +293,28 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
         </div>
 
         <div class="faq">
-          <h2>Questions</h2>
+          <h2>Frage & Antwort</h2>
           <details>
-            <summary>Is this a Reformer class?</summary>
-            <p>No. Every session is private and uses the Reformer and the other original apparatus.</p>
+            <summary>Ist es eine Reformer-Klasse?</summary>
+            <p>Nein. Jede Sitzung ist privat und verwendet den Reformer und die anderen ursprünglichen Geräte.</p>
           </details>
           <details>
-            <summary>I've never done Pilates.</summary>
-            <p>No problem. Every session starts at your level.</p>
+            <summary>Ich habe noch nie Pilates gemacht.</summary>
+            <p>Kein Problem. Jede Sitzung beginnt auf deinem Niveau.</p>
           </details>
           <details>
-            <summary>I have back problems.</summary>
-            <p>Check with your doctor first and tell Alice when you book. Pilates doesn't replace medical treatment.</p>
+            <summary>Ich habe Rückenprobleme.</summary>
+            <p>Konsultieren Sie zunächst Ihren Arzt und informieren Sie Alice bei der Buchung. Pilates ersetzt keine medizinische Behandlung.</p>
           </details>
           <details>
-            <summary>My schedule changes every week.</summary>
-            <p>No timetable. Book each session when it suits you, 6am to 8pm, weekends included.</p>
+            <summary>Mein Zeitplan ändert sich jede Woche.</summary>
+            <p>Kein fester Zeitplan. Buchen Sie jede Sitzung, wenn es Ihnen passt, von 6 Uhr bis 20 Uhr, einschließlich Wochenenden.</p>
           </details>
           <details>
-            <summary>Can I cancel?</summary>
-            <p>Free of charge up to 12 hours before.</p>
+            <summary>Kann ich stornieren?</summary>
+            <p>Ohne Gebühr bis 12 Stunden vorher.</p>
           </details>
+          <a class="desktop-cta" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Erste Einzelstunde buchen</a>
         </div>
       </div>
     </section>
@@ -284,25 +322,27 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
     <section class="booking-band" id="booking">
       <div class="section-wrap booking-inner">
         <div>
-          <h2>Two private sessions for the price of one</h2>
-          <p>Am Georgenstein 14, 82065 Baierbrunn · S7 Buchenhain · For Baierbrunn, Pullach, Grünwald, Icking, Straßlach, Ebenhausen, Schäftlarn, Solln and Harlaching.</p>
+          <h2>2. Probestunde kostenlos</h2>
+          <p>Am Georgenstein 14, 82065 Baierbrunn · S7 Buchenhain · Baierbrunn, Pullach, Grünwald, Icking, Straßlach, Ebenhausen, Schäftlarn, Solln und Harlaching.</p>
         </div>
         <!-- Replace # with your booking URL -->
-        <a class="button button-light" href="mailto:hello@rebellpilates.com?subject=Private%20Pilates%20booking">Book your first session</a>
+        <a class="desktop-cta2" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Zweite Einzelstunde kostenlos</a>
+        <a class="mobile-cta" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Erste Einzelstunde buchen</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <span>Rebell Pilates · Baierbrunn</span>
+    <a id="footer-button" href="index.html">Website besuchen</a>
     <nav aria-label="Legal links">
       <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Privacy policy</a>
-      <button type="button" id="cookie-settings">Cookie settings</button>
+      <a href="datenschutz.html">Datenschutz</a>
+      <button type="button" id="cookie-settings">Cookieeinstellungen</button>
     </nav>
   </footer>
 
-  <a class="mobile-sticky-cta" href="#booking">Book – 2nd session free</a>
+  <a class="mobile-sticky-cta" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Zweite Einzelstunde kostenlos</a>
   <script>
 // Small enhancement: keep the FAQ native and accessible.
 // Replace the cookie-settings placeholder with your consent-management tool.

@@ -700,34 +700,31 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
-/*Kontaktformular*/
+/* Kontaktformular */
 document.addEventListener("DOMContentLoaded", function () {
-    const contactForm = document.querySelector(".contact-form:not([data-native-submit])");
+    const contactForms = document.querySelectorAll(".contact-form:not([data-native-submit])");
 
-    if (contactForm) {
+    contactForms.forEach((contactForm) => {
         contactForm.addEventListener("submit", async function (e) {
-            e.preventDefault(); // Verhindert das Neuladen der Seite
+            e.preventDefault();
 
             const form = e.target;
             const submitBtn = form.querySelector('button[type="submit"]');
+            if (!submitBtn || submitBtn.disabled) return; // Verhindert Doppel-Absenden
+
             const originalBtnText = submitBtn.innerHTML;
 
-            // Sprache auslesen (prüft den Text des Sprach-Buttons)
             const langBtn = document.getElementById("lang-switch");
-            // Wenn der Button "DE" anzeigt, ist aktuell EN aktiv (und umgekehrt)
             const currentLang = langBtn && langBtn.textContent.trim().toUpperCase() === "DE" ? "en" : "de";
 
-            // Übersetzungen für Rückmeldungen & Status
             const translations = {
                 de: {
                     sending: "Wird gesendet...",
-                    success: "Vielen Dank! Deine Nachricht wurde erfolgreich gesendet. Wir melden uns in Kürze.",
                     errorGeneric: "Beim Senden ist ein Fehler aufgetreten.",
                     errorNetwork: "Netzwerkfehler: Bitte überprüfe deine Internetverbindung und versuche es erneut."
                 },
                 en: {
                     sending: "Sending...",
-                    success: "Thank you! Your message has been sent successfully. We will get back to you shortly.",
                     errorGeneric: "An error occurred while sending your message.",
                     errorNetwork: "Network error: Please check your internet connection and try again."
                 }
@@ -738,7 +735,7 @@ document.addEventListener("DOMContentLoaded", function () {
             // Honeypot (Spam-Schutz) prüfen
             const gotchaInput = form.querySelector('input[name="_gotcha"]');
             if (gotchaInput && gotchaInput.value !== "") {
-                return; // Bots stumm abfangen
+                return;
             }
 
             // Bestehende Rückmeldungen entfernen
@@ -747,46 +744,48 @@ document.addEventListener("DOMContentLoaded", function () {
                 existingAlert.remove();
             }
 
-            // Formulardaten sammeln
             const formData = new FormData(form);
 
-            // Button-Status ändern
+            // Button sperren
             submitBtn.disabled = true;
             submitBtn.style.opacity = "0.7";
             submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> ${t.sending}`;
 
             try {
                 const response = await fetch(form.action, {
-                    method: form.method,
+                    method: form.method || "POST",
                     body: formData,
                     headers: {
-                        'Accept': 'application/json'
+                        "Accept": "application/json"
                     }
                 });
 
                 if (response.ok) {
                     form.reset();
-                    window.location.href = "danke.html";
+                    // Absoluter Pfad ins Root-Verzeichnis; Button bleibt bis zum Seitenwechsel gesperrt
+                    window.location.assign("/danke.html");
+                    return;
                 } else {
-                    const data = await response.json();
                     let errorMsg = t.errorGeneric;
-                    if (data && data.errors) {
-                        errorMsg = data.errors.map(err => err.message).join(", ");
-                    }
+                    try {
+                        const data = await response.json();
+                        if (data && data.errors) {
+                            errorMsg = data.errors.map(err => err.message).join(", ");
+                        }
+                    } catch (_) {}
                     showFormMessage(form, errorMsg, "error");
                 }
             } catch (error) {
                 showFormMessage(form, t.errorNetwork, "error");
-            } finally {
-                // Button zurücksetzen
-                submitBtn.disabled = false;
-                submitBtn.style.opacity = "1";
-                submitBtn.innerHTML = originalBtnText;
             }
-        });
-    }
 
-    // Hilfsfunktion zur Anzeige von Meldungen
+            // Button nur im Fehlerfall wieder freigeben
+            submitBtn.disabled = false;
+            submitBtn.style.opacity = "1";
+            submitBtn.innerHTML = originalBtnText;
+        });
+    });
+
     function showFormMessage(formElement, message, type) {
         const alertBox = document.createElement("div");
         alertBox.className = `form-alert alert-${type}`;

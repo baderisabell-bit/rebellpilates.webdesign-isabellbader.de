@@ -1853,3 +1853,53 @@ a.btn-primary[data-i18n="booking_h2"]:active,
     text-decoration: none;
 }
 
+/* --- Textlayout der Startseite --- */
+.welcome-text,
+.pilates-content,
+.apparate-text {
+    max-width: 90%;
+}
+
+.welcome-text p,
+.pilates-content p,
+.instruktor-text p,
+.leistungsangebote-text p,
+.apparate-text p,
+.training-text p {
+    margin-top: 20px;
+}
+
+.welcome-text p span,
+.pilates-content p span,
+.instruktor-text p span,
+.leistungsangebote-text p span,
+.apparate-text p span,
+.training-text p span {
+    font-weight: 700;
+}
+
+@media (min-width: 769px) {
+    .instruktor-text,
+    .training-text {
+        padding-right: 10%;
+    }
+
+    .leistungsangebote-text {
+        padding-left: 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .pilates-content {
+        max-width: 100%;
+    }
+
+    .apparate-text {
+        width: 90% !important;
+        max-width: 90% !important;
+    }
+
+    .training-content {
+        width: 90%;
+    }
+}

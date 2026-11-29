@@ -343,10 +343,13 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
   <a class="mobile-sticky-cta" href="https://rebellpilates.setmore.com/services/bded1c18-1abe-4e78-98ce-6f7088fbf2bc">Buchen - 2. Einzelstunde gratis</a>
   <script>
 // Small enhancement: keep the FAQ native and accessible.
-// Replace the cookie-settings placeholder with your consent-management tool.
-document.getElementById("cookie-settings")?.addEventListener("click", () => {
-  alert("Connect your cookie consent tool here to manage cookie settings.");
-});
+  document.getElementById("cookie-settings")?.addEventListener("click", () => {
+    if (window.cookiehub?.openSettings) {
+      window.cookiehub.openSettings();
+    } else {
+      console.error("CookieHub settings are unavailable.");
+    }
+  });
 
   </script>
 </body>

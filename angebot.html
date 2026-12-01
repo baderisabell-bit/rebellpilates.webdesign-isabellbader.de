@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Classical private Pilates in Baierbrunn, near Pullach and Grünwald. Two private sessions for the price of one.">
-  <title>Rebell Pilates | Classical Pilates, one to one</title>
+  <meta name="description" content="Rebell Pilates in Baierbrunn: persönliches 1:1-Training nach der originalen Pilates-Methode Contrology – mit authentischen Geräten und individueller Betreuung. Zwei Einzelstunden zum Preis von einer.">
+  <title>Rebell Pilates - Isartal, Grünwald</title>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FG5BPDL"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -87,24 +87,45 @@ body {
 a { color: inherit; }
 img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .site-header {
-  height: 76px; padding: 0 max(6vw, 24px);
-  display: flex; align-items: center; justify-content: space-between;
-  border-bottom: 1px solid #eee;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    z-index: 1000;
 }
 .wordmark {
-  display: inline-block; padding: 7px 13px;
-  border: 1.5px solid var(--red); color: var(--ink);
-  text-decoration: none; letter-spacing: .16em;
-  font-size: 12px; font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
 }
-.wordmark:hover {
-  background: var(--red);
-  color: #fff;
+.wordmark img {
+    height: 50px;
+    width: auto;
+    display: block;
+    filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.1));
+    background-color: #ffffff;
 }
-.phone { text-decoration: none; font-size: 13px; font-weight: 600; }
+.phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
 .section-wrap { width: min(var(--content), 88%); margin: 0 auto; }
 .hero {
-  min-height: 480px; display: grid; grid-template-columns: .95fr 1.05fr;
+  min-height: 380px; display: grid; grid-template-columns: .95fr 1.05fr;
   gap: 7%; align-items: center; padding-top: 68px; padding-bottom: 76px;
 }
 .rating { margin: 0 0 18px; font-size: 12px; color: var(--muted); }
@@ -229,7 +250,9 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="Rebell Pilates home">REBELL PILATES</a>
+    <a href="index.html" class="wordmark">
+        <img src="images/logo-rebell-pilates.svg" alt="Rebell Pilates Logo">
+    </a>
     <a class="phone" href="tel:+491748238738" aria-label="Call Rebell Pilates">☎ <span>0174 8238738</span></a>
   </header>
 
@@ -237,7 +260,7 @@ blockquote cite { color: var(--muted); font-size: 11px; font-style: normal; }
     <section class="hero section-wrap">
       <div class="hero-copy">
         <p class="rating">★ 5.0 Sterne bei Google · Baierbrunn</p>
-        <h1>2. Probestunde kostenlos</h1>
+        <h1>2. Einzelstunde kostenlos</h1>
         <p class="lead">Orginales Pilates im persönlichen Einzeltraining nahe Pullach und Grünwald</p>
         <div class="price-row">
           <strong>€120</strong><del>€240</del><span>2 × 50 min · inkl. MwSt.</span>
